@@ -41,8 +41,8 @@ My current work is centered around building scalable Identity & Access Managemen
 |----------|------------|
 | 🧙 One Ring Identity Platform | [View Repository](https://github.com/RouterOtter/one-ring-identity-platform) |
 | 🔑 IAM Governance Framework | [View Repository](https://github.com/RouterOtter/iam-governance-framework) |
-| ⚙️ PowerShell Automation | [View Repository](https://github.com/RouterOtter/powershell-automation) |
-| 📘 Portainer RBAC Audit Runbook | [View Runbook](https://github.com/RouterOtter/one-ring-identity-platform/blob/main/docs/runbooks/portainer-rbac-audit.md) |
+| ⚙️ PowerShell/Python Automation | [View Repository](https://github.com/RouterOtter/one-ring-identity-platform/tree/main/automation) |
+| 📘 Runbooks | [View Runbook](https://github.com/RouterOtter/one-ring-identity-platform/tree/main/automation/docs/runbooks) |
 
 ---
 
