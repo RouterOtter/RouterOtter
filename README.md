@@ -1,4 +1,4 @@
-# 🦦 Hi, I'm Franchezca C. 
+# 🦦 Hi, I'm Franchezca C.
 
 ### Identity • Security • Infrastructure • Automation
 
@@ -10,7 +10,7 @@
 
 I'm an IT professional focused on enterprise infrastructure, identity services, endpoint management, automation, and security operations.
 
-My current work is centered around building scalable Identity & Access Management (IAM) solutions while developing expertise in identity governance, access automation, authentication systems, and security architecture.
+My current work is centered around building scalable Identity & Access Management (IAM) solutions while developing expertise in identity governance, access automation, authentication systems, and security architecture. Recently, I expanded ORIP with read-only Portainer RBAC auditing, drift/orphan detection, HTML status reporting, and repeatable runbooks.
 
 ---
 
@@ -18,13 +18,13 @@ My current work is centered around building scalable Identity & Access Managemen
 
 - Identity & Access Management (IAM)
 - Identity Governance & Administration (IGA)
-- Active Directory
+- Active Directory (including AGDLP modeling)
 - Microsoft Entra ID
-- RBAC Design
-- Single Sign-On (SSO)
+- RBAC Auditing & Drift Detection
+- Single Sign-On (SSO) & OAuth/OIDC
 - Infrastructure Engineering
 - Security Operations
-- Automation with PowerShell & Python
+- Automation with PowerShell, Python & Bash
 
 ---
 
@@ -32,16 +32,17 @@ My current work is centered around building scalable Identity & Access Managemen
 
 | Project | Description | Status |
 |----------|-------------|----------|
-| 🧙 **One Ring Identity Platform (ORIP)** | LOTR-themed enterprise IAM lab built on Hyper-V featuring Active Directory, Keycloak, MidPoint, GLPI, and Wazuh. | 🚀 In Development |
-| 🔑 **IAM Governance Framework** | Role-based access control model, approval workflows, and identity lifecycle management architecture. | 📋 Planning |
-| ⚙️ **PowerShell Automation** | Automation scripts for user administration, reporting, and operational tasks. | 🛠️ Active |
-| 🏗️ **Infrastructure Lab** | Windows Server, DNS, virtualization, and networking projects. | 🟢 Ongoing |
+| 🧙 **One Ring Identity Platform (ORIP)** | LOTR-themed enterprise IAM lab built on Hyper-V featuring Active Directory, Keycloak, MidPoint, GLPI, Wazuh, and read-only Portainer RBAC reporting. | 🚀 Active |
+| 🔑 **IAM Governance Framework** | Role-based access control model, approval workflows, access reviews, and identity lifecycle management architecture. | 🛠️ In Progress |
+| ⚙️ **Automation & Audit Tooling** | PowerShell, Bash, and Python scripts for user administration, read-only RBAC diffing, HTML reporting, and operational runbooks. | 🛠️ Active |
+| 🏗️ **Infrastructure Lab** | Windows Server, DNS, Hyper-V virtualization, Ubuntu hosts (`RIVENDELL`), and networking projects. | 🟢 Ongoing |
 
-| Project | Repository |
+| Project | Repository / Resource |
 |----------|------------|
 | 🧙 One Ring Identity Platform | [View Repository](https://github.com/RouterOtter/one-ring-identity-platform) |
 | 🔑 IAM Governance Framework | [View Repository](https://github.com/RouterOtter/iam-governance-framework) |
 | ⚙️ PowerShell Automation | [View Repository](https://github.com/RouterOtter/powershell-automation) |
+| 📘 Portainer RBAC Audit Runbook | [View Runbook](https://github.com/RouterOtter/one-ring-identity-platform/blob/main/docs/runbooks/portainer-rbac-audit.md) |
 
 ---
 
@@ -58,23 +59,23 @@ Hyper-V
 │
 ├── MINAS-TIRITH     (Active Directory & DNS)
 ├── OSGILIATH        (Secondary Domain Controller)
-├── RIVENDELL        (Keycloak)
+├── RIVENDELL        (Keycloak & Portainer / RBAC Audit Reporting)
 ├── WHITE-COUNCIL    (MidPoint)
 ├── PRANCING-PONY    (GLPI)
 ├── PALANTIR         (Wazuh)
 └── MORIA            (Vault)
 ```
 
-### Capabilities
+### Capabilities & Recent Milestones
 
 - Identity Lifecycle Management
-- Access Governance
-- Role-Based Access Control
+- Access Governance & Drift Detection
+- Role-Based Access Control (with OAuth orphan cleanup)
 - Single Sign-On
 - Multi-Factor Authentication
 - Automated Provisioning
 - Service Request Automation
-- Audit & Compliance Reporting
+- Read-Only Audit & HTML Compliance Reporting (`rbac_report_html.py` + [Portainer RBAC Audit Runbook](https://github.com/RouterOtter/one-ring-identity-platform/blob/main/docs/runbooks/portainer-rbac-audit.md))
 
 ---
 
@@ -104,6 +105,17 @@ Hyper-V
 ![Intune](https://img.shields.io/badge/Microsoft%20Intune-0078D4?style=for-the-badge)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge)
 
+### Certifications
+
+![CompTIA PenTest+](https://img.shields.io/badge/CompTIA-PenTest%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![CompTIA A+](https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![CompTIA Data+](https://img.shields.io/badge/CompTIA-Data%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![CompTIA Project+](https://img.shields.io/badge/CompTIA-Project%2B-C8202F?style=for-the-badge&logo=comptia&logoColor=white)
+![ITIL v4](https://img.shields.io/badge/ITIL-v4-005A9C?style=for-the-badge)
+
 ---
 
 ## 📚 Current Learning Roadmap
@@ -111,7 +123,7 @@ Hyper-V
 ```text
 Identity Governance
       ↓
-Advanced RBAC Design
+Advanced RBAC Design & Audit Reporting
       ↓
 Keycloak Federation
       ↓
